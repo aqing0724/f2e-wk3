@@ -1,0 +1,222 @@
+/*全域設定*/
+html {
+  background-color: #edf2c5;
+  box-sizing: border-box;
+}
+
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+
+body {
+  font-family: "Noto Sans", sans-serif;
+  color: #7d7d7d;
+  margin: 0;
+  line-height: 1.6;
+  min-width: 1120px;
+}
+
+/*Header*/
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1120px;
+  margin: 36px auto 8px;
+  padding: 0 8px;
+}
+
+.header-title{
+    color: #778A50;
+    font-size: 44px;
+    font-weight: 900;
+    line-height: 100%; 
+    width: 253px;
+    height: 60px;
+    font-family: "Noto Sans", sans-serif;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.header-right img {
+  width: 24px;
+  height: 24px;
+}
+
+.header-line {
+  height: 24px;
+  border-left: 1px solid #778a50;
+}
+
+.line{
+   height: 24px;
+   border: 1px solid #778A50;
+  
+}
+
+
+.fb{
+  width:24px;
+  height:24px;
+}
+
+.ig{
+  width:24px;
+  height:24px;
+  margin-left:12px;
+}
+
+.join{
+    color:#778A50;
+    font-family: "Noto Sans", sans-serif;
+    font-size: 14px;
+    margin-left: 12px;
+    border: 1px solid #778A50;
+    border-radius: 3px;
+    padding: 4px 8px;
+}
+
+.login{
+    color:#778A50;
+    font-family: "Noto Sans", sans-serif;
+    font-size: 14px;
+    margin-left: 12px;
+    border: 1px solid #778A50;
+    border-radius: 3px;
+    padding: 4px 8px;
+}
+
+/*Nav */
+nav {
+  width: 1120px;
+  margin: 10px auto 0;
+  background-color: #778a50;
+  border-radius: 3px;
+}
+
+nav ul {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav li {
+  margin-left: 15px;
+}
+
+nav a {
+  display: block;
+  color: #edf2c5;
+  text-decoration: none;
+  padding: 10px 20px;
+  font-weight: 900;
+  font-size: 16px;
+  border: 2px solid #778a50;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+nav a:hover {
+  background-color: #e5e9dc;
+  color: #617140;
+}
+
+
+.pumpink{
+    width: 1120px;
+    height: 448px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.constant{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 32px;
+}
+
+.left,.right{
+  width:528px;
+}
+
+.left-img {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-top: 32px;
+}
+
+
+/*Vegetables / Contact*/
+.left-title {
+    
+  background-color: #778a50;
+  color: #edf2c5;
+  font-weight: 900;
+  font-size: 16px;
+  padding: 10px 30px;
+  border-radius: 3px;
+  margin: 0 0 16px 0;
+  border: 2px solid #778a50; 
+  box-shadow: 0 2px 3px rgba(0,0,0,0.05);
+}
+
+.left-text{
+    color: #EDF2C5;
+    font-weight: 900;
+    font-size: 16px;
+    margin-left: 30px;
+    line-height: 150%;
+    font-family: "Noto Sans", sans-serif;
+}
+
+.right-title{
+  background-color: #778a50;
+  color: #edf2c5;
+  font-weight: 900;
+  font-size: 16px;
+  padding: 10px 30px;
+  border-radius: 3px;
+  margin: 0 0 16px 0;
+  border: 2px solid #778a50; 
+  box-shadow: 0 2px 3px rgba(0,0,0,0.05);
+}
+
+/*Contact*/
+.right-text {
+  background-color: #f7fbda;
+  border-radius: 3px;
+  color: #7d7d7d;
+  font-size: 12px;
+  line-height: 18px;
+  padding: 16px;
+}
+
+
+.body{
+      margin-top: 16px;
+    margin-bottom: 117px;
+    width: 1120px;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+
+/*Footer*/
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #778a50;
+  color: #edf2c5;
+  height: 60px;
+  font-size: 12px;
+}
+
